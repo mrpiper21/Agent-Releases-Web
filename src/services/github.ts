@@ -37,8 +37,8 @@ export interface ReleaseDownload {
 }
 
 const GITHUB_API_BASE = 'https://api.github.com'
-const REPO_OWNER = 'mrpiper21'
-const REPO_NAME = 'Agent-Releases'
+const REPO_OWNER = import.meta.env.VITE_REPO_OWNER;
+const REPO_NAME = import.meta.env.VITE_REPO_NAME;
 
 /**
  * Fetches the latest release from GitHub
